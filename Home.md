@@ -1,1 +1,1 @@
-Welcome to the bugless wiki!
+Welcome to the wiki!
